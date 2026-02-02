@@ -1,0 +1,46 @@
+name: favorite_movies
+description: "Приложение для управления списком любимых фильмов"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  image_picker_for_web: ^3.0.1
+  
+  # Хранение данных
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # Сохранение настроек темы
+  shared_preferences: ^2.2.2
+  
+  # Работа с изображениями
+  image_picker: ^1.0.4
+  cached_network_image: ^3.3.1
+  path_provider: ^2.1.1
+  
+  # Форматирование даты (опционально)
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  
+  # Генерация Hive адаптеров
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true
+  
+  # Активы приложения
+  assets:
+    - assets/
+    - assets/images/
